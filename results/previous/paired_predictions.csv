@@ -1,0 +1,21 @@
+review,expected_sentiment,expected_topics,predicted_sentiment,model_sentiment,reason,warning,confidence,predicted_topics,sentiment_correct,topic_correct,baseline_sentiment,baseline_correct
+"Qulaqcığın səsi çox təmizdir, bu qiymətə əla seçimdir!",Positive,Quality|Price,Positive,Positive,,,0.9998235106468201,Price,True,False,Positive,True
+Mağazanın Gəncə filialı saat neçəyə qədər işləyir?,Neutral,Service,Neutral,Neutral,,,0.9997339844703674,Price|Quality,True,False,Neutral,True
+Kuryer xəbər vermədən bağlamanı qonşuya qoyub getdi. Çox narazıyam.,Negative,Delivery,Negative,Negative,,,0.9998594522476196,Delivery,True,True,Negative,True
+"Parçası nazik olsa da, tikişləri çox səliqəlidir, bəyəndim.",Positive,Quality,Positive,Positive,,,0.9998140931129456,Quality,True,True,Positive,True
+çatdirilma ucun ayrica ne qeder pul vermeliyem?,Neutral,Delivery|Price,Neutral,Neutral,,,0.9996665716171265,Price|Delivery,True,True,Neutral,True
+"Çox sağ olun da, hədiyyəni bayramdan iki həftə sonra gətirdiniz, nə gözəl sürpriz!",Negative,Delivery,Positive,Positive,,,0.9998272061347961,,False,False,Positive,False
+"Məncə, heç də baha deyil, üstəlik çatdırılma da pulsuzdur. Əla!",Positive,Price|Delivery,Positive,Positive,,,0.9998307228088379,Price|Delivery,True,True,Positive,True
+"Qutuda şarj kabeli yox idi, bunu heç gözləmirdim.",Negative,Quality,Negative,Negative,,,0.9997478127479553,,True,False,Neutral,False
+"Mən boz rəngini götürdüm, ölçüsü 42-dir.",Neutral,,Neutral,Neutral,,,0.9997345805168152,,True,True,Neutral,True
+"Qaytarma zamanı satıcı bir dəfə də kobud danışmadı, çox nəzakətli idi.",Positive,Service,Positive,Positive,,,0.926744818687439,Service,True,True,Neutral,False
+"Qiymət kağızında 12 manat yazılıb, kassir məndən 16 manat aldı. Bu nə haqsızlıqdır?",Negative,Price|Service,Negative,Negative,,,0.9998317956924438,Price|Service,True,True,Neutral,False
+"Çatdırılma yaxşıdır, amma xidmət pisdir.",Neutral,Delivery|Service,Neutral,Negative,Müsbət və mənfi fikirlər tarazdır.,,0.999835729598999,Service|Delivery,True,True,Neutral,True
+"superdi vallah, cox xosuma geldi, hamıya meslehet gorurem",Positive,,Positive,Positive,,,0.999790370464325,,True,True,Positive,True
+"Necə də möhkəm tutacaqdır, fincanı yuyan kimi qopdu!",Negative,Quality,Negative,Positive,Rəydə açıq nasazlıq və ya xidmət problemi var.,,0.7592517137527466,Quality,True,True,Positive,False
+Geri ödəniş üçün qəbzin şəklini göndərmək kifayətdir?,Neutral,Service,Neutral,Neutral,,,0.9997562766075134,Price,True,False,Neutral,True
+"Kuryer yağışda belə gecikmədi, bağlamamı vaxtında aldım, çox sevindim!",Positive,Delivery,Positive,Positive,,,0.9998288154602051,Delivery,True,True,Positive,True
+"servis berbad isleyir, zenglerime cavab vermirler",Negative,Service,Negative,Negative,,,0.9998582601547241,Service|Quality,True,False,Negative,True
+"Endirimlə 65 manata düşdü, materialı da gözlədiyimdən yaxşıdır. Çox razı qaldım.",Positive,Price|Quality,Positive,Positive,,,0.9998270869255066,Price|Quality,True,True,Positive,True
+Bu gödəkçənin parçası ilə astarı eyni materialdandır?,Neutral,Quality,Neutral,Neutral,,,0.9997056126594543,Quality,True,True,Neutral,True
+"Ucuz aldım deyə sevinirdim, lakin çətir ilk yağışda sındı. Peşmanam.",Negative,Price|Quality,Negative,Negative,,,0.9998218417167664,Price|Quality,True,True,Neutral,False

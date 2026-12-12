@@ -1,0 +1,21 @@
+review,expected_sentiment,expected_topics
+"Qulaqcığın səsi çox təmizdir, bu qiymətə əla seçimdir!",Positive,Quality|Price
+"Mağazanın Gəncə filialı saat neçəyə qədər işləyir?",Neutral,Service
+"Kuryer xəbər vermədən bağlamanı qonşuya qoyub getdi. Çox narazıyam.",Negative,Delivery
+"Parçası nazik olsa da, tikişləri çox səliqəlidir, bəyəndim.",Positive,Quality
+"çatdirilma ucun ayrica ne qeder pul vermeliyem?",Neutral,Delivery|Price
+"Çox sağ olun da, hədiyyəni bayramdan iki həftə sonra gətirdiniz, nə gözəl sürpriz!",Negative,Delivery
+"Məncə, heç də baha deyil, üstəlik çatdırılma da pulsuzdur. Əla!",Positive,Price|Delivery
+"Qutuda şarj kabeli yox idi, bunu heç gözləmirdim.",Negative,Quality
+"Mən boz rəngini götürdüm, ölçüsü 42-dir.",Neutral,
+"Qaytarma zamanı satıcı bir dəfə də kobud danışmadı, çox nəzakətli idi.",Positive,Service
+"Qiymət kağızında 12 manat yazılıb, kassir məndən 16 manat aldı. Bu nə haqsızlıqdır?",Negative,Price|Service
+"Çatdırılma yaxşıdır, amma xidmət pisdir.",Neutral,Delivery|Service
+"superdi vallah, cox xosuma geldi, hamıya meslehet gorurem",Positive,
+"Necə də möhkəm tutacaqdır, fincanı yuyan kimi qopdu!",Negative,Quality
+"Geri ödəniş üçün qəbzin şəklini göndərmək kifayətdir?",Neutral,Service
+"Kuryer yağışda belə gecikmədi, bağlamamı vaxtında aldım, çox sevindim!",Positive,Delivery
+"servis berbad isleyir, zenglerime cavab vermirler",Negative,Service
+"Endirimlə 65 manata düşdü, materialı da gözlədiyimdən yaxşıdır. Çox razı qaldım.",Positive,Price|Quality
+"Bu gödəkçənin parçası ilə astarı eyni materialdandır?",Neutral,Quality
+"Ucuz aldım deyə sevinirdim, lakin çətir ilk yağışda sındı. Peşmanam.",Negative,Price|Quality

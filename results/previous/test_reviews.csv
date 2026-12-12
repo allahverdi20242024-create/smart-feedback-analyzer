@@ -1,0 +1,21 @@
+review,expected_sentiment,expected_topics
+"Bu qiymətə belə gözəl dəri çanta tapacağıma inanmırdım, əla keyfiyyətdir!",Positive,Price|Quality
+"Bağlama üçüncü gündür yoldadır, hələ də əlimə çatmayıb. Bezmişəm!",Negative,Delivery
+"Mağazanın məsləhətçisi mənə ölçü cədvəlini göndərdi.",Neutral,Service
+"Sağ olun e, səhv ölçünü dəyişməkdə nə qədər kömək etdiniz!",Positive,Service
+"Lap möhtəşəm xidmət imiş, bir sualıma beş gündür cavab gözləyirəm.",Negative,Service
+"Rayonlara çatdırılma haqqı 6 AZN göstərilir.",Neutral,Delivery|Price
+"İlk yumada köynəyin rəngi getdi, heyif verdiyim pula.",Negative,Quality|Price
+"Kuryer yağışa baxmayaraq düz vaxtında gəldi, çox sağ olsun!",Positive,Delivery
+"Məncə qiyməti münasibdir, amma satıcı kobuddur.",Neutral,Price|Service
+"Bu naqil heç bir həftə də işləmədi, çox məyus oldum.",Negative,Quality
+"Materyali lap superdi, tikisleri de seliqelidi.",Positive,Quality
+"Qutuda iki ədəd var.",Neutral,
+"Sürətinizə söz ola bilməz, sifarişim gələnə kimi mövsüm dəyişdi.",Negative,Delivery
+"Əvvəlkindən ucuz başa gəldi, yaxşı ki endirimi gözlədim!",Positive,Price
+"Parçası pambıqdır, fermuarı metaldandır.",Neutral,Quality
+"catdirilma yaxsi idi amma ekran sinib, telefon islemir, lap berbad oldu",Negative,Delivery|Quality
+"Qətiyyən baha deyil, çox sərfəli alış oldu.",Positive,Price
+"Operator bağlamanı sabah kuryerə verəcəklərini dedi.",Neutral,Service|Delivery
+"Nəzakətli danışsalar da, problemi həll etmədilər. Bu xidmətdən heç razı qalmadım.",Negative,Service
+"Bir az gecikdi, amma satıcı özü zəng edib üzr istədi, yenə də çox məmnun qaldım!",Positive,Delivery|Service

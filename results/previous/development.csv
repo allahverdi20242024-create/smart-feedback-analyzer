@@ -1,0 +1,25 @@
+review,expected_sentiment,cardiffnlp,cardiffnlp_score,LocalDoc,LocalDoc_score,baseline,hybrid
+"Qiymət münasibdir, almağa dəyər.",Positive,Neutral,0.48344576358795166,Positive,0.9998346567153931,Positive,Positive
+"Xidmətinizdən çox razıyam, sağ olun!",Positive,Positive,0.8824875354766846,Positive,0.9998251795768738,Positive,Positive
+"Əvvəl tərəddüd edirdim, indi çox bəyəndim.",Positive,Positive,0.6305263042449951,Positive,0.9998193383216858,Positive,Positive
+"Kuryer vaxtından qabaq çatdırdı, super!",Positive,Positive,0.8215863704681396,Positive,0.999816358089447,Positive,Positive
+Bu çanta heç də pis deyil.,Positive,Negative,0.8000041246414185,Neutral,0.9997417330741882,Positive,Neutral
+"Bahadır, amma çox rahat və möhkəmdir, yenə alaram.",Positive,Positive,0.7625514268875122,Positive,0.999823272228241,Positive,Positive
+ela mehsuldu cox beyendim,Positive,Positive,0.6792588829994202,Positive,0.9997779726982117,Positive,Positive
+Keyfiyyəti məni sevindirdi.,Positive,Positive,0.9137946963310242,Positive,0.9998058676719666,Positive,Positive
+Məhsulun qiyməti 40 manatdır.,Neutral,Neutral,0.7902845144271851,Neutral,0.9997879862785339,Neutral,Neutral
+Sifarişi çərşənbə günü götürdüm.,Neutral,Neutral,0.5863755345344543,Neutral,0.9997754693031311,Neutral,Neutral
+"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",Neutral,Positive,0.5779366493225098,Positive,0.9998354911804199,Neutral,Neutral
+İki rəngi var.,Neutral,Neutral,0.63969886302948,Neutral,0.9997527003288269,Neutral,Neutral
+"Nə yaxşıdır, nə də pis.",Neutral,Negative,0.4810044467449188,Positive,0.9998014569282532,Neutral,Positive
+Satıcı ilə telefonda danışdım.,Neutral,Neutral,0.8301827907562256,Neutral,0.999736487865448,Neutral,Neutral
+"Ucuzdur, lakin keyfiyyətsizdir.",Neutral,Negative,0.5547388792037964,Negative,0.999839186668396,Neutral,Neutral
+Çatdırılma neçəyədir?,Neutral,Neutral,0.7210935354232788,Neutral,0.9997329115867615,Neutral,Neutral
+Xidmətdən razı deyiləm.,Negative,Negative,0.6745766997337341,Negative,0.9998403787612915,Negative,Negative
+Qiymət həddən artıq bahadır!,Negative,Negative,0.7453711628913879,Negative,0.9998366832733154,Negative,Negative
+Qulaqcıq iki günə xarab oldu.,Negative,Negative,0.6764650940895081,Negative,0.9996446371078491,Negative,Negative
+Bu qədər gözləməkdən bezdim.,Negative,Negative,0.6892901062965393,Negative,0.9998125433921814,Negative,Negative
+"Əla, sifarişim cəmi 3 həftəyə gəldi.",Negative,Positive,0.47178325057029724,Positive,0.9997537732124329,Positive,Positive
+"Dizaynı xoşdur, amma işləmir, pulum boşa getdi.",Negative,Negative,0.7217275500297546,Negative,0.9998593330383301,Negative,Negative
+catdirilma berbad idi,Negative,Negative,0.9213833212852478,Negative,0.999835729598999,Negative,Negative
+Heç kim zəngimə cavab vermədi.,Negative,Negative,0.46727266907691956,Negative,0.9997825026512146,Neutral,Negative

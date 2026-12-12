@@ -1,0 +1,11 @@
+review,expected_sentiment,expected_topics
+"Kuryer ünvanı tapa bilmədi, amma axırda vaxtında çatdırdı. Çox razıyam.",Positive,Delivery
+"Saatın şüşəsi ilk gün cızıldı, heç bəyənmədim.",Negative,Quality
+"Geri ödəniş neçə gün çəkir?",Neutral,Service
+"Nə gözəl, bağlamam ad günümdən bir ay sonra gəldi!",Negative,Delivery
+"Qiymət bir az yüksəkdir, amma keyfiyyəti əladır, aldığıma peşman deyiləm.",Positive,Price|Quality
+"Xidmət mərkəzi həftəsonu işləyir?",Neutral,Service
+"Qiyməti dəyişməyib, əvvəlki kimi 29 manatdır.",Neutral,Price
+"cox sagolun operator tez cavab verdi, problemimi hell etdi",Positive,Service
+"Sifarişim çatdı, amma komplektdən iki hissə əskikdir. Məyus oldum.",Negative,Delivery|Quality
+"Bu qiymətə dəyməz, üstəlik satıcı mesajlarımı oxuyub susur.",Negative,Price|Service

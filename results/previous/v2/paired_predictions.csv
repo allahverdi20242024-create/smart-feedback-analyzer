@@ -1,0 +1,21 @@
+review,expected_sentiment,expected_topics,predicted_sentiment,model_sentiment,confidence,predicted_topics,sentiment_correct,topic_correct,baseline_sentiment,baseline_correct
+"Yeni lampam səhər tezdən çatdı, çox gözəl işləyir!",Positive,Delivery|Quality,Positive,Positive,0.999829888343811,Quality|Delivery,True,True,Positive,True
+"İki dəfə yazdım, dəstəkdən bir nəfər də maraqlanmadı. Çox pis xidmət aldım.",Negative,Service,Negative,Negative,0.9998592138290405,Service,True,True,Negative,True
+Bu modelin endirimdən əvvəlki qiyməti nə qədər idi?,Neutral,Price,Neutral,Neutral,0.9997357726097107,Price,True,True,Neutral,True
+Çəkmənin altı ikinci geyinişdə ayrıldı. Pərişan oldum.,Negative,Quality,Positive,Positive,0.9978750944137573,,False,False,Neutral,False
+"Satıcı mənə uyğun ölçünü elə səbrlə izah etdi ki, çox razı qaldım.",Positive,Service,Positive,Positive,0.9998387098312378,Service,True,True,Positive,True
+"Bravo, bağlamanı gətirmək üçün cəmi on gün lazım imiş!",Negative,Delivery,Positive,Positive,0.999778687953949,,False,False,Neutral,False
+"Parça möhkəmdir, lakin qiymət bahadır.",Neutral,Quality|Price,Neutral,Neutral,0.9969571828842163,Price|Quality,True,True,Neutral,True
+"kuryer cox mehriban idi, paketi qapiya qeder getirdi sag olsun",Positive,Delivery|Service,Positive,Positive,0.9998173117637634,Service|Delivery,True,True,Positive,True
+Ötən ay 18 manata aldığımı indi 35 manata satırlar. Bu lap insafsızlıqdır!,Negative,Price,Negative,Negative,0.9998512268066406,Price,True,True,Neutral,False
+Mavi variantdan birini seçdim.,Neutral,,Neutral,Neutral,0.9996423721313477,,True,True,Neutral,True
+"Bu qədər sərfəli qiymətə belə keyfiyyətli dəst gözləmirdim, çox sevindim.",Positive,Price|Quality,Positive,Positive,0.9998227953910828,Price|Quality,True,True,Positive,True
+"Super keyfiyyət, hələ istifadə etməmiş çantanın sapı qopdu.",Negative,Quality,Positive,Positive,0.9998020529747009,Quality,False,True,Positive,False
+"Operator dedi ki, çatdırılma şənbə günləri də olur.",Neutral,Service|Delivery,Neutral,Neutral,0.9997544884681702,Service|Delivery,True,True,Neutral,True
+"Çox bəyəndim, bacıma da birini alacağam!",Positive,,Positive,Positive,0.9997890591621399,,True,True,Positive,True
+"Endirim yaxşı idi, amma satıcının o cür danışmağından sonra buradan daha heç nə almaram.",Negative,Price|Service,Negative,Negative,0.999810516834259,Price|Service,True,True,Positive,False
+"Bu masanın materialı ağacdır, yoxsa plastik?",Neutral,Quality,Neutral,Neutral,0.9997653365135193,Quality,True,True,Neutral,True
+"Bir dəfə də gecikmədilər, çatdırılmadan çox məmnunam.",Positive,Delivery,Positive,Positive,0.9997871518135071,Delivery,True,True,Negative,False
+"Tez çatdı, ancaq adapter elə ilk gün qızıb söndü. İndi heç açılmır!",Negative,Delivery|Quality,Negative,Negative,0.9998636245727539,Delivery,True,False,Neutral,False
+Meslehetci mene iki ferqli qiymet teklifi gonderdi.,Neutral,Service|Price,Neutral,Neutral,0.8747239708900452,Price|Service,True,True,Neutral,True
+"Ucuz olmadığına baxmayaraq tikişləri o qədər səliqəlidir ki, aldığıma şadam.",Positive,Price|Quality,Positive,Positive,0.9998224377632141,Price|Quality,True,True,Positive,True

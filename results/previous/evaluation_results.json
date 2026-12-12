@@ -1,0 +1,18 @@
+{
+  "model": "LocalDoc/sentiment_analysis_azerbaijani",
+  "revision": "8a1fa5334ed7e05b4fae1d2e037fe1dbe2fedcf1",
+  "test_sha256": "7c07bed78f346de1b832cc0e2bc9e3482f104c342147f15e3aa3b3615cc9f189",
+  "total": 20,
+  "raw_model_accuracy": 0.85,
+  "sentiment_correct": 18,
+  "sentiment_accuracy": 0.9,
+  "baseline_correct": 12,
+  "baseline_accuracy": 0.6,
+  "topic_correct": 17,
+  "topics": {
+    "exact_match_accuracy": 0.85,
+    "micro_precision": 1.0,
+    "micro_recall": 0.8461538461538461,
+    "micro_f1": 0.9166666666666666
+  }
+}

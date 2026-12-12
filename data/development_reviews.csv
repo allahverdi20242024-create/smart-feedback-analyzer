@@ -1,0 +1,25 @@
+review,expected_sentiment
+"Qiymət münasibdir, almağa dəyər.",Positive
+"Xidmətinizdən çox razıyam, sağ olun!",Positive
+"Əvvəl tərəddüd edirdim, indi çox bəyəndim.",Positive
+"Kuryer vaxtından qabaq çatdırdı, super!",Positive
+"Bu çanta heç də pis deyil.",Positive
+"Bahadır, amma çox rahat və möhkəmdir, yenə alaram.",Positive
+"ela mehsuldu cox beyendim",Positive
+"Keyfiyyəti məni sevindirdi.",Positive
+"Məhsulun qiyməti 40 manatdır.",Neutral
+"Sifarişi çərşənbə günü götürdüm.",Neutral
+"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",Neutral
+"İki rəngi var.",Neutral
+"Nə yaxşıdır, nə də pis.",Neutral
+"Satıcı ilə telefonda danışdım.",Neutral
+"Ucuzdur, lakin keyfiyyətsizdir.",Neutral
+"Çatdırılma neçəyədir?",Neutral
+"Xidmətdən razı deyiləm.",Negative
+"Qiymət həddən artıq bahadır!",Negative
+"Qulaqcıq iki günə xarab oldu.",Negative
+"Bu qədər gözləməkdən bezdim.",Negative
+"Əla, sifarişim cəmi 3 həftəyə gəldi.",Negative
+"Dizaynı xoşdur, amma işləmir, pulum boşa getdi.",Negative
+"catdirilma berbad idi",Negative
+"Heç kim zəngimə cavab vermədi.",Negative

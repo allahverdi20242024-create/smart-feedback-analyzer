@@ -1,0 +1,6 @@
+review,expected_sentiment,expected_topics
+"Ucuzdur, amma işləmir. Bir daha almaram!",Negative,Price|Quality
+"Operator zəngimə gec cavab verdi.",Negative,Service
+"Dəstək komandası sualımı dərhal həll etdi, təşəkkürlər!",Positive,Service
+"Sifarişimi bazar ertəsi qapıya gətirəcəklər.",Neutral,Delivery
+"Qutunu açanda gördüm ki, ekran çatlayıb.",Negative,Quality

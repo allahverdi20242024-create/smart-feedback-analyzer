@@ -1,0 +1,44 @@
+{
+  "model": "LocalDoc/sentiment_analysis_azerbaijani",
+  "revision": "8a1fa5334ed7e05b4fae1d2e037fe1dbe2fedcf1",
+  "test_sha256": "ca4a9affdf0a26ea49f938726d815eccb6b115e39823d370c3df62077b6a986d",
+  "total": 20,
+  "class_counts": {
+    "Negative": 7,
+    "Neutral": 6,
+    "Positive": 7
+  },
+  "confusion_matrix": {
+    "Negative": {
+      "Negative": 6,
+      "Neutral": 0,
+      "Positive": 1
+    },
+    "Neutral": {
+      "Negative": 0,
+      "Neutral": 6,
+      "Positive": 0
+    },
+    "Positive": {
+      "Negative": 0,
+      "Neutral": 0,
+      "Positive": 7
+    }
+  },
+  "mean_model_confidence": 0.9841145128011703,
+  "raw_errors_above_90pct": 2,
+  "review_flags": 0,
+  "decision_changes": 2,
+  "raw_model_accuracy": 0.85,
+  "sentiment_correct": 19,
+  "sentiment_accuracy": 0.95,
+  "baseline_correct": 14,
+  "baseline_accuracy": 0.7,
+  "topic_correct": 14,
+  "topics": {
+    "exact_match_accuracy": 0.7,
+    "micro_precision": 0.8333333333333334,
+    "micro_recall": 0.8,
+    "micro_f1": 0.8163265306122449
+  }
+}

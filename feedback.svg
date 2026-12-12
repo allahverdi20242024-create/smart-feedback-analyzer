@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="156" viewBox="0 0 280 156">
+  <defs>
+    <linearGradient id="ink" x1="0" x2="0.85" y2="1">
+      <stop stop-color="#ab9bff"/><stop offset=".55" stop-color="#8267ff"/><stop offset="1" stop-color="#5936db"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0.25" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#eeeaff"/>
+    </linearGradient>
+    <filter id="shadow" x="-60%" y="-60%" width="220%" height="240%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#34258d" flood-opacity=".13"/>
+    </filter>
+    <path id="shine" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9"/>
+  </defs>
+  <ellipse cx="138" cy="78" rx="103" ry="49" transform="rotate(-13 138 78)" stroke="#e4dfff" fill="none"/>
+  <ellipse cx="140" cy="78" rx="114" ry="54" transform="rotate(17 140 78)" stroke="#e8e4ff" stroke-dasharray="4 6" fill="none"/>
+  <circle cx="139" cy="77" r="63" fill="#f4f1ff"/>
+  <circle cx="139" cy="77" r="52" fill="#ede8ff"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(90 41) rotate(-7 47 36)">
+      <path d="M19 0H76Q96 0 96 20V49Q96 69 76 69H43L23 83Q19 86 19 81V69Q0 69 0 49V20Q0 0 19 0Z" fill="url(#ink)"/>
+      <path d="M19 2H76Q93 2 94 19" fill="none" stroke="#fff" opacity=".35" stroke-width="2"/>
+      <g stroke="#fff" stroke-width="6" stroke-linecap="round">
+        <path d="M26 30v9m11-17v25m11-33v41m11-28v16m11-21v25"/>
+      </g>
+    </g>
+    <g transform="translate(189 47) rotate(12)">
+      <circle r="25" fill="url(#paper)" stroke="#fff" stroke-width="3"/>
+      <g stroke="#6549d8" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M-9 5Q0 16 9 5M-7-6v3m14-3v3"/>
+      </g>
+    </g>
+    <g transform="translate(79 99) rotate(-14)">
+      <circle r="19" fill="#fff" stroke="#efecff"/>
+      <path d="M-7 7Q0-1 7 7M-6-6v2m12-2v2" fill="none" stroke="#8874e5" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g fill="#997eff">
+    <use href="#shine" x="66" y="43"/><use href="#shine" x="211" y="107"/>
+    <use href="#shine" x="166" y="115" transform="translate(57 37) scale(.65)"/>
+    <circle cx="40" cy="83" r="3"/><circle cx="239" cy="66" r="2.5"/><circle cx="151" cy="16" r="2.5"/>
+  </g>
+</svg>

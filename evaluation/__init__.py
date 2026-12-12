@@ -1,0 +1,1 @@
+"""Development və müstəqil qiymətləndirmə."""

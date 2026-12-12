@@ -1,0 +1,21 @@
+review,expected_sentiment,expected_topics
+"Yeni lampam səhər tezdən çatdı, çox gözəl işləyir!",Positive,Delivery|Quality
+"İki dəfə yazdım, dəstəkdən bir nəfər də maraqlanmadı. Çox pis xidmət aldım.",Negative,Service
+"Bu modelin endirimdən əvvəlki qiyməti nə qədər idi?",Neutral,Price
+"Çəkmənin altı ikinci geyinişdə ayrıldı. Pərişan oldum.",Negative,Quality
+"Satıcı mənə uyğun ölçünü elə səbrlə izah etdi ki, çox razı qaldım.",Positive,Service
+"Bravo, bağlamanı gətirmək üçün cəmi on gün lazım imiş!",Negative,Delivery
+"Parça möhkəmdir, lakin qiymət bahadır.",Neutral,Quality|Price
+"kuryer cox mehriban idi, paketi qapiya qeder getirdi sag olsun",Positive,Delivery|Service
+"Ötən ay 18 manata aldığımı indi 35 manata satırlar. Bu lap insafsızlıqdır!",Negative,Price
+"Mavi variantdan birini seçdim.",Neutral,
+"Bu qədər sərfəli qiymətə belə keyfiyyətli dəst gözləmirdim, çox sevindim.",Positive,Price|Quality
+"Super keyfiyyət, hələ istifadə etməmiş çantanın sapı qopdu.",Negative,Quality
+"Operator dedi ki, çatdırılma şənbə günləri də olur.",Neutral,Service|Delivery
+"Çox bəyəndim, bacıma da birini alacağam!",Positive,
+"Endirim yaxşı idi, amma satıcının o cür danışmağından sonra buradan daha heç nə almaram.",Negative,Price|Service
+"Bu masanın materialı ağacdır, yoxsa plastik?",Neutral,Quality
+"Bir dəfə də gecikmədilər, çatdırılmadan çox məmnunam.",Positive,Delivery
+"Tez çatdı, ancaq adapter elə ilk gün qızıb söndü. İndi heç açılmır!",Negative,Delivery|Quality
+"Meslehetci mene iki ferqli qiymet teklifi gonderdi.",Neutral,Service|Price
+"Ucuz olmadığına baxmayaraq tikişləri o qədər səliqəlidir ki, aldığıma şadam.",Positive,Price|Quality

@@ -1,0 +1,21 @@
+review,expected_sentiment,expected_topics,predicted_sentiment,model_sentiment,confidence,predicted_topics,sentiment_correct,topic_correct,baseline_sentiment,baseline_correct
+"Bu qiymətə belə gözəl dəri çanta tapacağıma inanmırdım, əla keyfiyyətdir!",Positive,Price|Quality,Positive,Positive,0.9998026490211487,Price|Quality,True,True,Positive,True
+"Bağlama üçüncü gündür yoldadır, hələ də əlimə çatmayıb. Bezmişəm!",Negative,Delivery,Negative,Negative,0.9998440742492676,Delivery,True,True,Neutral,False
+Mağazanın məsləhətçisi mənə ölçü cədvəlini göndərdi.,Neutral,Service,Neutral,Neutral,0.9997826218605042,Service,True,True,Neutral,True
+"Sağ olun e, səhv ölçünü dəyişməkdə nə qədər kömək etdiniz!",Positive,Service,Positive,Positive,0.9998296499252319,,True,False,Neutral,False
+"Lap möhtəşəm xidmət imiş, bir sualıma beş gündür cavab gözləyirəm.",Negative,Service,Positive,Positive,0.9997808337211609,Service,False,True,Positive,False
+Rayonlara çatdırılma haqqı 6 AZN göstərilir.,Neutral,Delivery|Price,Neutral,Neutral,0.9997420907020569,Price|Delivery,True,True,Neutral,True
+"İlk yumada köynəyin rəngi getdi, heyif verdiyim pula.",Negative,Quality|Price,Negative,Negative,0.9997830986976624,,True,False,Neutral,False
+"Kuryer yağışa baxmayaraq düz vaxtında gəldi, çox sağ olsun!",Positive,Delivery,Positive,Positive,0.9998342990875244,Delivery,True,True,Positive,True
+"Məncə qiyməti münasibdir, amma satıcı kobuddur.",Neutral,Price|Service,Neutral,Negative,0.9998490810394287,Price|Service,True,True,Neutral,True
+"Bu naqil heç bir həftə də işləmədi, çox məyus oldum.",Negative,Quality,Negative,Negative,0.9991137385368347,Quality,True,True,Neutral,False
+"Materyali lap superdi, tikisleri de seliqelidi.",Positive,Quality,Positive,Positive,0.9998260140419006,Quality,True,True,Positive,True
+Qutuda iki ədəd var.,Neutral,,Neutral,Neutral,0.9997852444648743,,True,True,Neutral,True
+"Sürətinizə söz ola bilməz, sifarişim gələnə kimi mövsüm dəyişdi.",Negative,Delivery,Neutral,Neutral,0.9545131325721741,,False,False,Neutral,False
+"Əvvəlkindən ucuz başa gəldi, yaxşı ki endirimi gözlədim!",Positive,Price,Positive,Positive,0.9997406601905823,Price,True,True,Positive,True
+"Parçası pambıqdır, fermuarı metaldandır.",Neutral,Quality,Neutral,Neutral,0.9997557997703552,Quality,True,True,Neutral,True
+"catdirilma yaxsi idi amma ekran sinib, telefon islemir, lap berbad oldu",Negative,Delivery|Quality,Negative,Negative,0.9998574256896973,Quality|Delivery,True,True,Negative,True
+"Qətiyyən baha deyil, çox sərfəli alış oldu.",Positive,Price,Positive,Positive,0.9998283386230469,Price,True,True,Positive,True
+Operator bağlamanı sabah kuryerə verəcəklərini dedi.,Neutral,Service|Delivery,Neutral,Neutral,0.9996727705001831,Service|Delivery,True,True,Neutral,True
+"Nəzakətli danışsalar da, problemi həll etmədilər. Bu xidmətdən heç razı qalmadım.",Negative,Service,Negative,Negative,0.9998526573181152,Service,True,True,Positive,False
+"Bir az gecikdi, amma satıcı özü zəng edib üzr istədi, yenə də çox məmnun qaldım!",Positive,Delivery|Service,Positive,Positive,0.9998345375061035,Service|Delivery,True,True,Negative,False
