@@ -12,6 +12,8 @@ baseRadius = "0.65rem"
 gatherUsageStats = false
 
 [server]
+enableXsrfProtection = true
+enableCORS = true
 maxUploadSize = 2
 fileWatcherType = "none"
 

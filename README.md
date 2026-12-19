@@ -12,6 +12,7 @@ Yoxlanmış mühit Windows 11 x64, Python 3.13.14, Intel Core i7-14650HX və 16 
 
 ```powershell
 python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m pip check
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1
@@ -20,6 +21,12 @@ python -m venv .venv
 Brauzerdə [lokal tətbiqi](http://127.0.0.1:8501) açın. Serveri dayandırmaq üçün terminalda Ctrl+C basın. Linux və macOS-da virtual mühitin Python yolu `.venv/bin/python` olur. Bu platformalarda ayrıca sınaq aparılmayıb.
 
 İlk analizdə internet lazımdır. Hugging Face-dən LocalDoc çəkiləri (təxminən 1,11 GB) və tokenizer yüklənir. Model lokal keşdə qalır. Rəylər CPU-da emal olunur. Təkrar istifadədə interneti tam söndürmək üçün modeli endirdikdən sonra PowerShell-də `$env:HF_HUB_OFFLINE="1"` təyin edib eyni əmri işlədin. Yükləmə alınmasa, tətbiq xəta göstərir. Baseline avtomatik işə düşmür.
+
+## Məxfilik və təhlükəsizlik
+
+Lokal server əsas budağın standart ayarları ilə yalnız `127.0.0.1` ünvanında açılır. Model faylları sabit reviziyadan Safetensors formatında yüklənir. Model deposundan əlavə Python kodunun icrası söndürülüb.
+
+[Onlayn demo](https://smart-feedback-analyzer.streamlit.app/) ayrıca `codex/streamlit-cloud` budağından işləyir. Brauzerə daxil edilən mətn və CSV faylları Streamlit serverinə göndərilir. Yalnız anonim nümunələrdən istifadə edin. Tətbiq rəyləri fayla və ya verilənlər bazasına yazmır. Analiz nəticələri sessiya daxilində saxlanır. CSV yükləmək üçün əlavə sütunları silib yalnız anonim `review` sütununu saxlamaq tövsiyə olunur.
 
 ## İstifadə və demo
 
@@ -80,8 +87,8 @@ Model üçün `eval()` və `torch.inference_mode()` istifadə olunur. Eyni anda 
 
 | Yanaşma | Düzgün | Accuracy | Keşdən yükləmə | 24 rəy, CPU |
 | --- | ---: | ---: | ---: | ---: |
-| CardiffNLP | 18/24 | 75,00% | 1,92 s | 0,48 s |
-| LocalDoc | 19/24 | 79,17% | 0,97 s | 0,53 s |
+| CardiffNLP | 18/24 | 75,00% | 4,98 s | 0,54 s |
+| LocalDoc | 19/24 | 79,17% | 1,55 s | 0,43 s |
 | LocalDoc və qərar qaydaları | 23/24 | 95,83% | — | — |
 | Lüğət baseline | 22/24 | 91,67% | — | — |
 
@@ -121,7 +128,7 @@ Model, qaydalar və qiymətləndirmə kodu sabitləşdirildikdən sonra [20 yeni
 | Əvvəlki tətbiq | 19/20 · 95% | 14/20 · 70% |
 | **Yenilənmiş tətbiq** | **19/20 · 95%** | **16/20 · 80%** |
 
-[Əvvəlki versiya](results/previous/paired_predictions.csv) dəyişikliklərdən öncə saxlanmış ZIP-dən çıxarılıb və [hazırkı versiya](results/predictions.csv) ilə eyni 20 rəydə işlədilib. [Əvvəlki](results/previous/paired_results.json) və [cari](results/evaluation_results.json) hesabatlarda test faylının SHA-256 dəyəri eynidir. İlkin modelin sinifləri və balları da eyni oldu. Cari skript yalnız cari nəticələri yenidən yaradır. Lüğət və düzəlişsiz model yalnız sentiment üçündür.
+[Əvvəlki versiya](results/previous/paired_predictions.csv) dəyişikliklərdən öncə saxlanmış ZIP-dən çıxarılıb və [hazırkı versiya](results/predictions.csv) ilə eyni 20 rəydə işlədilib. [Əvvəlki](results/previous/paired_results.json) və [cari](results/evaluation_results.json) hesabatlarda test faylının SHA-256 dəyəri eynidir. İlkin modelin sinifləri eyni qaldı. Kitabxanalar yenilənəndən sonra iki rəyin model balında 0,000002-dən kiçik fərq yarandı. Cari skript yalnız cari nəticələri yenidən yaradır. Lüğət və düzəlişsiz model yalnız sentiment üçündür.
 
 Sentiment Accuracy düzgün tonların sayının bütün rəylərə nisbətidir. Topic Exact Match üçün mövzu çoxluqları eyni olmalıdır. Sıra nəzərə alınmır. Micro göstəriciləri bütün rəy–mövzu cütləri üzrə hesablanır. 23 düzgün, 2 artıq və 2 buraxılmış mövzu qeydi var.
 
@@ -187,7 +194,7 @@ $env:RUN_MODEL_TESTS="1"
 .\.venv\Scripts\python.exe -m evaluation.development
 ```
 
-**Lokal QA nəticəsi.** İki real model testi daxil olmaqla 79 test keçdi. SentencePiece/SWIG yüklənərkən köhnəlmə xəbərdarlıqları göründü. `pip check`, sintaksis, Ruff kod və format yoxlamaları keçdi. Ruff və brauzer sınağı üçün istifadə edilən Playwright əlavə yoxlama vasitələridir, tətbiqin asılılıqları deyil. Chrome-da tək rəy, nümunə seçimi, demo, siyahı redaktəsi, fayl yükləmə, yanlış CSV xəbərdarlığı, sarkazm xəbərdarlığı, yoxlama və ton filtrləri, səhifələmə sınaqdan keçirildi. İki bölmənin düzülüşü 320–1280 piksel aralığında səkkiz ekran enində yoxlanıldı. Eyni mühitdə oflayn təkrar qiymətləndirmə eyni JSON və CSV fayllarını verdi.
+**Lokal QA nəticəsi.** İki real model testi daxil olmaqla 81 test keçdi. `pip check`, sintaksis, Ruff kod və format yoxlamaları keçdi. Ruff və brauzer sınağı üçün istifadə edilən Playwright əlavə yoxlama vasitələridir, tətbiqin asılılıqları deyil. Chrome-da tək rəy, nümunə seçimi, demo, siyahı redaktəsi, fayl yükləmə, yanlış CSV xəbərdarlığı, sarkazm xəbərdarlığı, yoxlama və ton filtrləri, səhifələmə sınaqdan keçirildi. İki bölmənin düzülüşü 320–1280 piksel aralığında səkkiz ekran enində yoxlanıldı. Eyni mühitdə oflayn təkrar qiymətləndirmə eyni JSON və CSV fayllarını verdi.
 
 ## Növbəti təkmilləşdirmələr
 

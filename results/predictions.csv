@@ -8,11 +8,11 @@ Kuryer xəbər vermədən bağlamanı qonşuya qoyub getdi. Çox narazıyam.,Neg
 "Məncə, heç də baha deyil, üstəlik çatdırılma da pulsuzdur. Əla!",Positive,Price|Delivery,Positive,Positive,,,0.9998307228088379,Price|Delivery,True,True,Positive,True
 "Qutuda şarj kabeli yox idi, bunu heç gözləmirdim.",Negative,Quality,Negative,Negative,,,0.9997478127479553,Quality,True,True,Neutral,False
 "Mən boz rəngini götürdüm, ölçüsü 42-dir.",Neutral,,Neutral,Neutral,,,0.9997345805168152,,True,True,Neutral,True
-"Qaytarma zamanı satıcı bir dəfə də kobud danışmadı, çox nəzakətli idi.",Positive,Service,Positive,Positive,,,0.926744818687439,Service,True,True,Neutral,False
+"Qaytarma zamanı satıcı bir dəfə də kobud danışmadı, çox nəzakətli idi.",Positive,Service,Positive,Positive,,,0.9267460703849792,Service,True,True,Neutral,False
 "Qiymət kağızında 12 manat yazılıb, kassir məndən 16 manat aldı. Bu nə haqsızlıqdır?",Negative,Price|Service,Negative,Negative,,,0.9998317956924438,Price|Service,True,True,Neutral,False
 "Çatdırılma yaxşıdır, amma xidmət pisdir.",Neutral,Delivery|Service,Neutral,Negative,Müsbət və mənfi fikirlər tarazdır.,,0.999835729598999,Service|Delivery,True,True,Neutral,True
 "superdi vallah, cox xosuma geldi, hamıya meslehet gorurem",Positive,,Positive,Positive,,,0.999790370464325,,True,True,Positive,True
-"Necə də möhkəm tutacaqdır, fincanı yuyan kimi qopdu!",Negative,Quality,Negative,Positive,Rəydə açıq nasazlıq və ya xidmət problemi var.,,0.7592517137527466,Quality,True,True,Positive,False
+"Necə də möhkəm tutacaqdır, fincanı yuyan kimi qopdu!",Negative,Quality,Negative,Positive,Rəydə açıq nasazlıq və ya xidmət problemi var.,,0.7592530846595764,Quality,True,True,Positive,False
 Geri ödəniş üçün qəbzin şəklini göndərmək kifayətdir?,Neutral,Service,Neutral,Neutral,,,0.9997562766075134,Service,True,True,Neutral,True
 "Kuryer yağışda belə gecikmədi, bağlamamı vaxtında aldım, çox sevindim!",Positive,Delivery,Positive,Positive,,,0.9998288154602051,Delivery,True,True,Positive,True
 "servis berbad isleyir, zenglerime cavab vermirler",Negative,Service,Negative,Negative,,,0.9998582601547241,Service|Quality,True,False,Negative,True

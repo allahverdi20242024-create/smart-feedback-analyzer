@@ -1,9 +1,11 @@
-torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl#sha256=8f81dedb4c6076ec325acc3b47525f9c550e5284a18eae1d9061c543f7b6e7de ; sys_platform == "linux" and python_version == "3.13" and platform_machine == "x86_64"
-torch==2.8.0 ; sys_platform != "linux" or python_version != "3.13" or platform_machine != "x86_64"
-transformers==4.57.3
-sentencepiece==0.2.1
-streamlit==1.52.2
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl#sha256=fc57e4c0ab24a187090e631e778c9519cdd3ed2ebf8950444e3daa8648ee2595 ; sys_platform == "linux" and python_version == "3.13" and platform_machine == "x86_64"
+torch==2.16.0 ; sys_platform != "linux" or python_version != "3.13" or platform_machine != "x86_64"
+transformers==5.27.1
+sentencepiece==0.2.3
+streamlit==1.68.0
 plotly==6.5.0
 pandas==2.3.3
 scikit-learn==1.8.0
-pytest==9.0.2
+pytest==9.2.0
+pillow==13.0.0
+protobuf==7.37.1

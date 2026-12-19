@@ -5,6 +5,7 @@ from threading import Lock
 
 os.environ.setdefault("HF_HUB_DOWNLOAD_TIMEOUT", "120")
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
+os.environ.setdefault("HF_HUB_DISABLE_TELEMETRY", "1")
 
 import torch
 from transformers import AutoModelForSequenceClassification, XLMRobertaTokenizer
@@ -13,7 +14,7 @@ CARDIFF = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
 LOCALDOC = "LocalDoc/sentiment_analysis_azerbaijani"
 SELECTED = LOCALDOC
 REVISIONS = {
-    CARDIFF: "f2f1202b1bdeb07342385c3f807f9c07cd8f5cf8",
+    CARDIFF: "48de035c693d1ae475bcf32c71d5b0f2588c160a",
     LOCALDOC: "8a1fa5334ed7e05b4fae1d2e037fe1dbe2fedcf1",
 }
 # Hər iki modelin kartındakı sıra. LocalDoc config-də adlar LABEL_0 və s.-dir.
@@ -21,7 +22,7 @@ LABELS = ("Negative", "Neutral", "Positive")
 
 
 class SentimentModel:
-    """Çəkiləri bir dəfə yükləyir, mətnləri səkkizlik qruplarla emal edir."""
+    """Çəkiləri bir dəfə yükləyir, mətnləri ikilik qruplarla emal edir."""
 
     def __init__(self, name: str = SELECTED) -> None:
         revision = REVISIONS[name]
@@ -29,7 +30,9 @@ class SentimentModel:
         torch.set_num_threads(min(torch.get_num_threads(), 4))
         self.tokenizer = XLMRobertaTokenizer.from_pretrained(name, revision=revision)
         self.model = (
-            AutoModelForSequenceClassification.from_pretrained(name, revision=revision)
+            AutoModelForSequenceClassification.from_pretrained(
+                name, revision=revision, use_safetensors=True, trust_remote_code=False
+            )
             .cpu()
             .eval()
         )
