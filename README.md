@@ -1,5 +1,7 @@
 # Smart Feedback Analyzer
 
+**Streamlit Community Cloud üçün demo budağı.** Python 3.13 və `app.py` seçin. Bu demo rəyləri serverdə, hər dəfə iki mətndən ibarət qruplarla emal edir. Yalnız anonim nümunələrdən istifadə edin. Aşağıdakı ekran görüntüləri və qiymətləndirmə [lokal versiyaya](https://github.com/allahverdi20242024-create/smart-feedback-analyzer/tree/main) aiddir.
+
 Azərbaycan dilində onlayn mağaza rəylərini təhlil edən lokal Streamlit tətbiqi. Alıcı məhsuldan razı qalıb çatdırılmadan şikayət edə bilər. Buna görə alət ümumi emosional tonu və qeyd edilən mövzuları ayrı hesablayır.
 
 **20 yeni rəydə** emosional ton 19 dəfə (95%), mövzuların tam siyahısı 16 dəfə (80%) düzgün tapıldı. Mövzu üzrə micro F1 92% oldu. [Proqnozlar](results/predictions.csv) · [Metrikalar](results/evaluation_results.json) · [Demo görüntüsü](docs/batch.png)

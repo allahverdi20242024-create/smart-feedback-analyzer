@@ -16,4 +16,5 @@ maxUploadSize = 2
 fileWatcherType = "none"
 
 [client]
+showErrorDetails = "none"
 toolbarMode = "minimal"

@@ -39,7 +39,7 @@ def header() -> None:
             "<h1>Smart Feedback Analyzer</h1></div>",
             width="content",
         )
-        st.html('<span class="local">Lokal rejim</span>', width="content")
+        st.html('<span class="local">Onlayn demo</span>', width="content")
         with st.popover("Təlimat", icon=":material/help_outline:"):
             st.markdown("**Tək rəy**")
             st.write("Rəyi yazıb Analyze düyməsinə basın və ya nümunə seçin.")
@@ -51,11 +51,11 @@ def header() -> None:
                 "Yoxlama işarəsi mümkün sarkazm və ya aşağı model balını göstərir. Yüksək bal düzgün cavaba zəmanət vermir."
             )
             st.caption(
-                "İlk istifadədə 1,11 GB model endirilir. Rəylər bu kompüterdə emal olunur."
+                "İlk analizdə server modeli yükləyir. Nəticələr cari sessiyada göstərilir."
             )
     st.html(
         '<div class="intro"><h2>Rəy analizi</h2>'
-        "<p>Müştəri rəylərinin emosional tonunu və mövzularını müəyyən edin.</p></div>"
+        "<p>Rəylər Streamlit serverində emal olunur. Şəxsi və məxfi məlumat daxil etməyin.</p></div>"
     )
 
 

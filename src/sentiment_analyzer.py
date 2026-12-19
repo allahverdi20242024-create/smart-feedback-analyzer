@@ -1,6 +1,7 @@
 """XLM-R modelləri ilə CPU üzərində üç sinifli proqnoz."""
 
 import os
+from threading import Lock
 
 os.environ.setdefault("HF_HUB_DOWNLOAD_TIMEOUT", "120")
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
@@ -24,6 +25,7 @@ class SentimentModel:
 
     def __init__(self, name: str = SELECTED) -> None:
         revision = REVISIONS[name]
+        self._batch_lock = Lock()
         torch.set_num_threads(min(torch.get_num_threads(), 4))
         self.tokenizer = XLMRobertaTokenizer.from_pretrained(name, revision=revision)
         self.model = (
@@ -38,15 +40,17 @@ class SentimentModel:
     def predict(self, texts: list[str]) -> list[tuple[str, float]]:
         """Hər mətn üçün ən yüksək softmax balını və uyğun sinfi qaytarır."""
         predictions = []
-        for start in range(0, len(texts), 8):
-            inputs = self.tokenizer(
-                texts[start : start + 8],
-                padding=True,
-                truncation=True,
-                max_length=512,
-                return_tensors="pt",
-            )
-            probabilities = self.model(**inputs).logits.softmax(dim=-1)
+        for start in range(0, len(texts), 2):
+            # Eyni anda yalnız bir kiçik qrup server yaddaşından istifadə edir.
+            with self._batch_lock:
+                inputs = self.tokenizer(
+                    texts[start : start + 2],
+                    padding=True,
+                    truncation=True,
+                    max_length=512,
+                    return_tensors="pt",
+                )
+                probabilities = self.model(**inputs).logits.softmax(dim=-1)
             scores, labels = probabilities.max(dim=-1)
             for idx, score in zip(labels.tolist(), scores.tolist(), strict=True):
                 if not 0 <= score <= 1:
