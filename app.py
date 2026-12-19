@@ -58,13 +58,11 @@ def run_analysis(key: str, source: str, content: str | bytes) -> list[Result]:
         try:
             with st.spinner("Analiz gedir… İlk istifadədə model yüklənir (1,11 GB)."):
                 results = analyze(valid, load_model())
-        except (OSError, RuntimeError, ImportError, ValueError, TypeError) as exc:
+        except (OSError, RuntimeError, ImportError, ValueError, TypeError):
             st.session_state.pop(f"active_{key}", None)
             st.error(
                 "Model işə düşmədi. İnterneti, boş yaddaşı və quraşdırmanı yoxlayın."
             )
-            with st.expander("Texniki məlumat"):
-                st.text(str(exc))
             return []
         if key == "batch":
             st.session_state.pop("only_flagged", None)

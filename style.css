@@ -47,21 +47,21 @@
 .intro {padding:20px 0 8px}
 .stApp .intro h2 {color:var(--navy);font-size:32px;letter-spacing:-1.1px;line-height:1.25;font-weight:700;padding:0}
 .stApp .intro p {font-size:15px;line-height:1.5;color:var(--muted);margin:6px 0 0}
-.stTabs [data-baseweb="tab-list"] {
+.stTabs [role="tablist"] {
   width:fit-content;background:#eaeaf5;padding:5px;gap:3px;border-radius:13px;
 }
-.stTabs [data-baseweb="tab"] {
+.stTabs [role="tab"] {
   height:40px;border-radius:9px;padding:0 18px;color:#5e6581;
 }
-.stTabs [data-baseweb="tab"] p {font-size:14px;display:flex;gap:8px;align-items:center}
+.stTabs [role="tab"] p {font-size:14px;display:flex;gap:8px;align-items:center}
 
-.stTabs [data-baseweb="tab"][aria-selected="true"] {
+.stTabs [role="tab"][aria-selected="true"] {
   background:#fff; color:var(--violet);box-shadow:0 1px 5px #2c245b14;
 }
-.stTabs [data-baseweb="tab-highlight"],.stTabs [data-baseweb="tab-border"] {display:none}
+.stTabs [role="tablist"] {border:0}.stTabs [role="tab"]::after {display:none}
 .stTabs [role="tabpanel"] {padding-top:20px}
 @media(min-width:990px){
-  .stTabs [data-baseweb="tab-list"] {margin-left:auto;margin-top:-82px;margin-bottom:17px}
+  .stTabs [role="tablist"] {margin-left:auto;margin-top:-82px;margin-bottom:17px}
 }
 .stApp :is(.st-key-entry,.st-key-output,.st-key-batch_input,.st-key-donut,.st-key-bars,.st-key-results) {
   background:#fff;
@@ -172,7 +172,7 @@
 }
 @media (max-width:989px) {
   .intro {padding:6px 0}
-  .stTabs [data-baseweb="tab-list"] {margin:0}
+  .stTabs [role="tablist"] {margin:0}
   .metrics {grid-template-columns:repeat(2,1fr)}
   .summary span {margin-left:0}
 }
@@ -200,7 +200,7 @@
   .st-key-masthead button p {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .stApp .intro h2 {font-size:26px}
   .stApp .intro p {font-size:14px}
-  .stTabs [data-baseweb="tab-list"] {width:100%;padding:4px}
+  .stTabs [role="tablist"] {width:100%;padding:4px}
   .stTabs [role=tab] {padding:0 6px;flex:auto;height:38px}
   .stTabs [role=tab] p {font-size:13px;gap:5px}
   .stTabs [role=tabpanel] {padding-top:14px}

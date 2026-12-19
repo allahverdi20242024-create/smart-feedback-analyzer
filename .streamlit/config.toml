@@ -12,8 +12,12 @@ baseRadius = "0.65rem"
 gatherUsageStats = false
 
 [server]
+address = "127.0.0.1"
+enableXsrfProtection = true
+enableCORS = true
 maxUploadSize = 2
 fileWatcherType = "none"
 
 [client]
+showErrorDetails = "none"
 toolbarMode = "minimal"
